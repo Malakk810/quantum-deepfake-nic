@@ -99,6 +99,8 @@ Run them in this order:
 | 26 | `context_table.ipynb` | 15 min | input pool, raw features, search outputs | twin, logistic regression and a 4-unit MLP on the same 8 inputs, on val and with one manipulation held out |
 | 27 | `single_test.ipynb` | about 25 min | final circuits output, input pool, raw features | the single test: frozen finalists and the linear probe on FF++ test and Celeb-DF |
 | 28 | `paper_figures.ipynb` | under 1 min | single test, context table and final circuits outputs | the paper's tables (CSV, LaTeX, Markdown) and figures |
+| 29 | `reviewer_checks.ipynb` | 30.8 min | input pool, raw features, genome search, search analysis and single test outputs | checks for the first review: split table, what the search picks, frame-level against video-level fitness, PCA refit without the inner frames, exhaustive PLS-only space, greedy at the search budget, paired intervals for the CZ ring and the input gap, software versions |
+| 30 | `second_review_checks.ipynb` | 3.8 min | input pool, single test, final circuits and search analysis outputs | checks for the second review: clustered bootstrap (FF++ pairs, Celeb-DF identities) for every test interval, probe gap, run-to-run variability, training count |
 
 The two searches (notebooks 12 and 13) use short-training learning rate 0.03, tied with 0.1 in the ranking check.
 GWO stopped early in both runs (260 and 240 circuits), when no new circuits came up for 20 rounds.
